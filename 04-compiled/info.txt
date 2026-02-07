@@ -1,0 +1,10 @@
+Task 1
+Welcome
+
+Download Task Files
+Download the task file and get started. The binary can also be found in the AttackBox inside the /root/Rooms/Compiled/ directory.
+
+Note: The binary will not execute if using the AttackBox. However, you can still solve the challenge.
+
+Answer the questions below
+What is the password?
