@@ -1,0 +1,11 @@
+Task 1
+Challenge
+
+Start Machine
+Hello Hacker!
+
+TopTierConversions LTD is proud to announce its latest and greatest product launch: MD2PDF.
+
+This easy-to-use utility converts markdown files to PDF and is totally secure! Right...?
+
+Note: Please allow 3-5 minutes for the VM to boot up fully before attempting the challenge.
